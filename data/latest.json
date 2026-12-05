@@ -2,12 +2,12 @@
   "version": 2,
   "source": "https://scheduling.sim.edu.sg/rad/rest/campus?id=SIM",
   "campus": "SIM Campus",
-  "scraped_at": "2026-12-04T23:03:45.929Z",
+  "scraped_at": "2026-12-05T22:38:38.912Z",
   "schedule_dates": [
-    "2026-12-05"
+    "2026-12-06"
   ],
   "incomplete": false,
-  "site_total": 32,
+  "site_total": 1,
   "rooms": [
     {
       "room": "LT.A.1.20",
@@ -23,7 +23,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 5,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LAB.A.5.11",
@@ -39,7 +39,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 2,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.A.2.17B",
@@ -175,7 +175,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 5,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LAB.A.5.17A",
@@ -191,7 +191,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 5,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.A.1.10",
@@ -215,7 +215,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 1,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.A.1.08",
@@ -223,7 +223,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 1,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LAB.A.5.15",
@@ -247,7 +247,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 5,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.A.1.09B",
@@ -279,7 +279,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 5,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.A.2.09B",
@@ -303,7 +303,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 2,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.A.3.16",
@@ -311,7 +311,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 3,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.A.3.11",
@@ -375,7 +375,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.A.3.12",
@@ -455,7 +455,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.A.3.09B",
@@ -559,7 +559,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.A.4.09A",
@@ -575,7 +575,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.A.4.18",
@@ -679,7 +679,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 3,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.A.5.09A/A.5.09B",
@@ -719,7 +719,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LAB.A.5.14",
@@ -831,7 +831,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "TR.3",
@@ -871,7 +871,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "A.5.01B_RS",
@@ -927,7 +927,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "FR.A.3.05A",
@@ -959,7 +959,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.B.3.07/B.3.08",
@@ -1063,7 +1063,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 2,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.B.2.07/B.2.08",
@@ -1207,7 +1207,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 5,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.5.06",
@@ -1223,7 +1223,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 5,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.B.2.09",
@@ -1255,7 +1255,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.4.04",
@@ -1263,7 +1263,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 2
+      "activities": 0
     },
     {
       "room": "LT.B.4.03",
@@ -1311,7 +1311,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.B.2.07",
@@ -1327,7 +1327,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 5,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.4.17",
@@ -1375,7 +1375,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 5,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "MPH.A1",
@@ -2495,7 +2495,7 @@
       "building": "SIM Campus Block D",
       "block": "D",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "TennisCourt1",
@@ -2503,7 +2503,7 @@
       "building": "SIM Campus Block D",
       "block": "D",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "D.Others.3",
@@ -2620,383 +2620,6 @@
   ],
   "rows": [
     {
-      "start": "9:00 AM",
-      "end": "4:00 PM",
-      "start_min": 540,
-      "end_min": 960,
-      "block": "A",
-      "floor": 5,
-      "room": "LAB.A.5.14/A.5.15",
-      "event": "Guided Enrolment and Academic Advise",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.5.14/A.5.15 (Combined Lab-60pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "A",
-      "floor": 2,
-      "room": "LT.A.2.16",
-      "event": "COMM3003 - VF01 : People and Persuasion - RMIT",
-      "status": "PAST",
-      "description": "People and Persuasion - RMIT",
-      "room_description": "A.2.16 (112pax)"
-    },
-    {
-      "start": "9:00 AM",
-      "end": "4:00 PM",
-      "start_min": 540,
-      "end_min": 960,
-      "block": "A",
-      "floor": 5,
-      "room": "LAB.A.5.17C/A.5.17D",
-      "event": "Guided Enrolment and Academic Advise",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.5.17C/A.5.17D (Combined Lab-60pax)"
-    },
-    {
-      "start": "9:00 AM",
-      "end": "4:00 PM",
-      "start_min": 540,
-      "end_min": 960,
-      "block": "A",
-      "floor": 5,
-      "room": "LAB.A.5.08A/A.5.08B",
-      "event": "Guided Enrolment and Academic Advise",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.5.08A/A.5.08B (Combined Lab-48pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "A",
-      "floor": 1,
-      "room": "LT.A.1.16",
-      "event": "COMM2894 - VF02 : Contemporary Asian Modernities - RMIT",
-      "status": "PAST",
-      "description": "Contemporary Asian Modernities - RMIT",
-      "room_description": "A.1.16 (112pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "A",
-      "floor": 1,
-      "room": "LT.A.1.08",
-      "event": "COMM2894 - VF01 : Contemporary Asian Modernities - RMIT",
-      "status": "PAST",
-      "description": "Contemporary Asian Modernities - RMIT",
-      "room_description": "A.1.08 (112pax)"
-    },
-    {
-      "start": "9:00 AM",
-      "end": "4:00 PM",
-      "start_min": 540,
-      "end_min": 960,
-      "block": "A",
-      "floor": 5,
-      "room": "LAB.A.5.20A/A.5.20B",
-      "event": "Guided Enrolment and Academic Advise",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.5.20A/A.5.20B (Combined Lab-60pax-CRS)"
-    },
-    {
-      "start": "9:00 AM",
-      "end": "4:00 PM",
-      "start_min": 540,
-      "end_min": 960,
-      "block": "A",
-      "floor": 5,
-      "room": "LAB.A.5.17A/A.5.17B",
-      "event": "Guided Enrolment and Academic Advise",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.5.17A/A.5.17B (Combined Lab-60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "11:30 AM",
-      "start_min": 510,
-      "end_min": 690,
-      "block": "A",
-      "floor": 2,
-      "room": "SR.A.2.17C",
-      "event": "AFM500 - LP01 : Capstone Project - UoL",
-      "status": "PAST",
-      "description": "Capstone Project - UoL",
-      "room_description": "A.2.17C (48pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "A",
-      "floor": 3,
-      "room": "LT.A.3.16",
-      "event": "COMM3003 - VF02 : People and Persuasion - RMIT",
-      "status": "PAST",
-      "description": "People and Persuasion - RMIT",
-      "room_description": "A.3.16 (112pax)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "4:30 PM",
-      "start_min": 480,
-      "end_min": 990,
-      "block": "A",
-      "floor": 4,
-      "room": "LT.A.4.07A",
-      "event": "SIM-RMIT Induction and Orientation Day (January 2027 Intake)",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.07A (80pax)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "4:30 PM",
-      "start_min": 480,
-      "end_min": 990,
-      "block": "A",
-      "floor": 4,
-      "room": "LT.A.4.04",
-      "event": "SIM-RMIT Induction and Orientation Day (January 2027 Intake)",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.04 (80pax)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "4:30 PM",
-      "start_min": 480,
-      "end_min": 990,
-      "block": "A",
-      "floor": 4,
-      "room": "SR.A.4.07B",
-      "event": "SIM-RMIT Induction and Orientation Day (January 2027 Intake)",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.07B (48pax)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "4:30 PM",
-      "start_min": 480,
-      "end_min": 990,
-      "block": "A",
-      "floor": 4,
-      "room": "SR.A.4.06",
-      "event": "SIM-RMIT Induction and Orientation Day (January 2027 Intake)",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.06 (48pax)"
-    },
-    {
-      "start": "11:00 AM",
-      "end": "2:00 PM",
-      "start_min": 660,
-      "end_min": 840,
-      "block": "A",
-      "floor": 3,
-      "room": "SR.A.3.05A/A.3.05B",
-      "event": "Christmas Mechanical Keyboard Building Workshop",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.3.05A/A.3.05B (Combined-90pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "11:30 AM",
-      "start_min": 510,
-      "end_min": 690,
-      "block": "A",
-      "floor": 4,
-      "room": "LT.A.4.09B",
-      "event": "IOM- - L03 : Introduction to Management - SIM",
-      "status": "PAST",
-      "description": "Introduction to Management - SIM",
-      "room_description": "A.4.09B (80pax)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "4:30 PM",
-      "start_min": 480,
-      "end_min": 990,
-      "block": "A",
-      "floor": 4,
-      "room": "LT.A.4.05",
-      "event": "SIM-RMIT Induction and Orientation Day (January 2027 Intake)",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.05 (192pax)"
-    },
-    {
-      "start": "9:00 AM",
-      "end": "11:00 AM",
-      "start_min": 540,
-      "end_min": 660,
-      "block": "A",
-      "floor": null,
-      "room": "BambooCourtyard",
-      "event": "SIM Taekwondo Training - December",
-      "status": "PAST",
-      "description": "",
-      "room_description": "Bamboo Courtyard"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "4:30 PM",
-      "start_min": 480,
-      "end_min": 990,
-      "block": "A",
-      "floor": null,
-      "room": "Foyer.B",
-      "event": "SIM-RMIT Induction and Orientation Day (January 2027 Intake)",
-      "status": "PAST",
-      "description": "",
-      "room_description": "4.02B Foyer B"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "4:30 PM",
-      "start_min": 480,
-      "end_min": 990,
-      "block": "A",
-      "floor": null,
-      "room": "GrandHall",
-      "event": "SIM-RMIT Induction and Orientation Day (January 2027 Intake)",
-      "status": "PAST",
-      "description": "",
-      "room_description": "4.02B Grand Hall"
-    },
-    {
-      "start": "3:30 PM",
-      "end": "6:30 PM",
-      "start_min": 930,
-      "end_min": 1110,
-      "block": "B",
-      "floor": 2,
-      "room": "LT.B.2.03",
-      "event": "CM1015 - L10A : Computational Mathematics - UoL",
-      "status": "PAST",
-      "description": "Computational Mathematics - UoL",
-      "room_description": "B.2.03 (188pax)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "6:30 PM",
-      "start_min": 480,
-      "end_min": 1110,
-      "block": "B",
-      "floor": 5,
-      "room": "LT.B.5.03",
-      "event": "SIG Internal Presentation Day",
-      "status": "PAST",
-      "description": "",
-      "room_description": "B.5.03 (188pax-CRS)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 5,
-      "room": "LT.B.5.01",
-      "event": "AC2091 - LP01 : Financial Reporting - UoL",
-      "status": "PAST",
-      "description": "Financial Reporting - UoL",
-      "room_description": "B.5.01 (134pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.01",
-      "event": "PS3086 - L40 : Democracy:Trans., Cons., Back. - UoL",
-      "status": "PAST",
-      "description": "Democracy:Trans., Cons., Back. - UoL",
-      "room_description": "B.4.01 (134pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.04",
-      "event": "IS3167 - L41 : Mgt & Innovation of E-Business - UoL",
-      "status": "PAST",
-      "description": "Mgt & Innovation of E-Business - UoL",
-      "room_description": "B.4.04 (130pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "11:30 AM",
-      "start_min": 510,
-      "end_min": 690,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.04",
-      "event": "IS3167 - L43 : Mgt & Innovation of E-Business - UoL",
-      "status": "PAST",
-      "description": "Mgt & Innovation of E-Business - UoL",
-      "room_description": "B.4.04 (130pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.16",
-      "event": "ST3188 - L42 : Stats Mthds for Mkt Research - UoL",
-      "status": "PAST",
-      "description": "Stats Mthds for Mkt Research - UoL",
-      "room_description": "B.4.16 (134pax)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "6:30 PM",
-      "start_min": 480,
-      "end_min": 1110,
-      "block": "B",
-      "floor": 5,
-      "room": "LT.B.5.04",
-      "event": "SIG Internal Presentation Day",
-      "status": "PAST",
-      "description": "",
-      "room_description": "B.5.04 (130pax-CRS)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.09/B.5.10",
-      "event": "SIMYEN Hackathon",
-      "status": "PAST",
-      "description": "",
-      "room_description": "B.5.09/B.5.10 (Combined-116pax)"
-    },
-    {
       "start": "8:00 AM",
       "end": "10:00 PM",
       "start_min": 480,
@@ -3008,32 +2631,6 @@
       "status": "PAST",
       "description": "",
       "room_description": "D.2.02 (Multipurpose Sports Hall)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "12:00 PM",
-      "start_min": 480,
-      "end_min": 720,
-      "block": "D",
-      "floor": null,
-      "room": "TennisCourt2",
-      "event": "FSA Tennis Trainings December 2026",
-      "status": "PAST",
-      "description": "",
-      "room_description": "D.4.01 (Tennis Court 2)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "12:00 PM",
-      "start_min": 480,
-      "end_min": 720,
-      "block": "D",
-      "floor": null,
-      "room": "TennisCourt1",
-      "event": "FSA Tennis Trainings December 2026",
-      "status": "PAST",
-      "description": "",
-      "room_description": "D.4.01 (Tennis Court 1)"
     }
   ],
   "auto": true
