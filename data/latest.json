@@ -2,12 +2,12 @@
   "version": 2,
   "source": "https://scheduling.sim.edu.sg/rad/rest/campus?id=SIM",
   "campus": "SIM Campus",
-  "scraped_at": "2026-12-18T20:24:41.428Z",
+  "scraped_at": "2026-12-19T19:38:05.519Z",
   "schedule_dates": [
-    "2026-12-19"
+    "2026-12-20"
   ],
   "incomplete": false,
-  "site_total": 59,
+  "site_total": 1,
   "rooms": [
     {
       "room": "LT.A.1.20",
@@ -71,7 +71,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 1,
-      "activities": 6
+      "activities": 0
     },
     {
       "room": "LT.A.3.08",
@@ -687,7 +687,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 5,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.A.3.05B",
@@ -719,7 +719,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 2
+      "activities": 0
     },
     {
       "room": "LAB.A.5.14",
@@ -823,7 +823,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 5,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.A.4.05",
@@ -871,7 +871,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "A.5.01B_RS",
@@ -1071,7 +1071,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 2,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LAB.B.3.13A",
@@ -1135,7 +1135,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.3.05",
@@ -1223,7 +1223,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 5,
-      "activities": 2
+      "activities": 0
     },
     {
       "room": "SR.B.2.09",
@@ -1239,7 +1239,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.3.16",
@@ -1255,7 +1255,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.4.04",
@@ -1263,7 +1263,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.4.03",
@@ -1415,7 +1415,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 5,
-      "activities": 8
+      "activities": 0
     },
     {
       "room": "SR.B.4.10",
@@ -1455,7 +1455,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 7
+      "activities": 0
     },
     {
       "room": "SR.B.5.10",
@@ -1471,7 +1471,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 5,
-      "activities": 6
+      "activities": 0
     },
     {
       "room": "SR.B.4.09",
@@ -1487,7 +1487,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 6
+      "activities": 0
     },
     {
       "room": "SR.B.5.08",
@@ -1503,7 +1503,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 9
+      "activities": 0
     },
     {
       "room": "LT.B.3.06",
@@ -2463,7 +2463,7 @@
       "building": "SIM Campus Block D",
       "block": "D",
       "floor": null,
-      "activities": 3
+      "activities": 1
     },
     {
       "room": "MPSH.A",
@@ -2495,7 +2495,7 @@
       "building": "SIM Campus Block D",
       "block": "D",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "TennisCourt1",
@@ -2503,7 +2503,7 @@
       "building": "SIM Campus Block D",
       "block": "D",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "D.Others.3",
@@ -2620,771 +2620,17 @@
   ],
   "rows": [
     {
-      "start": "3:30 PM",
-      "end": "6:30 PM",
-      "start_min": 930,
-      "end_min": 1110,
-      "block": "A",
-      "floor": 1,
-      "room": "LT.A.1.17",
-      "event": "CSIT321 - L206 : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "A.1.17 (498pax) Auditorium"
-    },
-    {
-      "start": "3:30 PM",
-      "end": "6:30 PM",
-      "start_min": 930,
-      "end_min": 1110,
-      "block": "A",
-      "floor": 1,
-      "room": "LT.A.1.17",
-      "event": "CSIT321 - L201 : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "A.1.17 (498pax) Auditorium"
-    },
-    {
-      "start": "3:30 PM",
-      "end": "6:30 PM",
-      "start_min": 930,
-      "end_min": 1110,
-      "block": "A",
-      "floor": 1,
-      "room": "LT.A.1.17",
-      "event": "CSIT321 - L203 : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "A.1.17 (498pax) Auditorium"
-    },
-    {
-      "start": "3:30 PM",
-      "end": "6:30 PM",
-      "start_min": 930,
-      "end_min": 1110,
-      "block": "A",
-      "floor": 1,
-      "room": "LT.A.1.17",
-      "event": "CSIT321 - L202 : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "A.1.17 (498pax) Auditorium"
-    },
-    {
-      "start": "3:30 PM",
-      "end": "6:30 PM",
-      "start_min": 930,
-      "end_min": 1110,
-      "block": "A",
-      "floor": 1,
-      "room": "LT.A.1.17",
-      "event": "CSIT321 - L205 : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "A.1.17 (498pax) Auditorium"
-    },
-    {
-      "start": "3:30 PM",
-      "end": "6:30 PM",
-      "start_min": 930,
-      "end_min": 1110,
-      "block": "A",
-      "floor": 1,
-      "room": "LT.A.1.17",
-      "event": "CSIT321 - L204 : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "A.1.17 (498pax) Auditorium"
-    },
-    {
-      "start": "10:00 AM",
-      "end": "6:00 PM",
-      "start_min": 600,
-      "end_min": 1080,
-      "block": "A",
-      "floor": 5,
-      "room": "SR.A.5.09A/A.5.09B",
-      "event": "SIM Investment Club EXCO Interview 19/12",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.5.09A/A.5.09B (Combined-90pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "11:30 AM",
-      "start_min": 510,
-      "end_min": 690,
-      "block": "A",
-      "floor": 4,
-      "room": "LT.A.4.09B",
-      "event": "ECO- - L01 : Elements of Economics - SIM",
-      "status": "PAST",
-      "description": "Elements of Economics - SIM",
-      "room_description": "A.4.09B (80pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "A",
-      "floor": 4,
-      "room": "LT.A.4.09B",
-      "event": "SSEL- - L03 : Study Skills for Eff. Learning - SIM",
-      "status": "PAST",
-      "description": "Study Skills for Eff. Learning - SIM",
-      "room_description": "A.4.09B (80pax)"
-    },
-    {
-      "start": "10:00 AM",
-      "end": "6:00 PM",
-      "start_min": 600,
-      "end_min": 1080,
-      "block": "A",
-      "floor": 5,
-      "room": "SR.A.5.11/A.5.12",
-      "event": "SIM Investment Club EXCO Interview 19/12",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.5.11/A.5.12 (Combined-90pax)"
-    },
-    {
       "start": "9:00 AM",
-      "end": "11:00 AM",
+      "end": "1:00 PM",
       "start_min": 540,
-      "end_min": 660,
-      "block": "A",
-      "floor": null,
-      "room": "BambooCourtyard",
-      "event": "SIM Taekwondo Training - December",
-      "status": "PAST",
-      "description": "",
-      "room_description": "Bamboo Courtyard"
-    },
-    {
-      "start": "3:30 PM",
-      "end": "6:30 PM",
-      "start_min": 930,
-      "end_min": 1110,
-      "block": "B",
-      "floor": 2,
-      "room": "SR.B.2.07/B.2.08",
-      "event": "AFM500 - LP01 : Capstone Project - UoL",
-      "status": "PAST",
-      "description": "Capstone Project - UoL",
-      "room_description": "B.2.07/B.2.08 (Combined-60pax)"
-    },
-    {
-      "start": "2:00 PM",
-      "end": "5:00 PM",
-      "start_min": 840,
-      "end_min": 1020,
-      "block": "B",
-      "floor": null,
-      "room": "Foyer.C",
-      "event": "SIM FENCING TRAINING",
-      "status": "PAST",
-      "description": "",
-      "room_description": "MPH Foyer C"
-    },
-    {
-      "start": "3:30 PM",
-      "end": "6:30 PM",
-      "start_min": 930,
-      "end_min": 1110,
-      "block": "B",
-      "floor": 5,
-      "room": "LT.B.5.01",
-      "event": "EC2066 - LP01 : Microeconomics - UoL",
-      "status": "PAST",
-      "description": "Microeconomics - UoL",
-      "room_description": "B.5.01 (134pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 5,
-      "room": "LT.B.5.01",
-      "event": "AC2091 - LP01 : Financial Reporting - UoL",
-      "status": "PAST",
-      "description": "Financial Reporting - UoL",
-      "room_description": "B.5.01 (134pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.06",
-      "event": "EC1002 - L44 : Introduction to Economics - UoL",
-      "status": "PAST",
-      "description": "Introduction to Economics - UoL",
-      "room_description": "B.4.06 (188pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.01",
-      "event": "PS3086 - L40 : Democracy:Trans., Cons., Back. - UoL",
-      "status": "PAST",
-      "description": "Democracy:Trans., Cons., Back. - UoL",
-      "room_description": "B.4.01 (134pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "11:30 AM",
-      "start_min": 510,
-      "end_min": 690,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.04",
-      "event": "ST3189 - L41 : Machine Learning - UoL",
-      "status": "PAST",
-      "description": "Machine Learning - UoL",
-      "room_description": "B.4.04 (130pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.13",
-      "event": "CSIT321 - T24H : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.13",
-      "event": "CSIT321 - T24A : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.13",
-      "event": "CSIT321 - T24B : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.13",
-      "event": "CSIT321 - T24C : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.13",
-      "event": "CSIT321 - T24D : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.13",
-      "event": "CSIT321 - T24E : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.13",
-      "event": "CSIT321 - T24G : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.13",
-      "event": "CSIT321 - T24F : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.07",
-      "event": "CSIT321 - T22E : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.07 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.07",
-      "event": "CSIT321 - T22D : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.07 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.07",
-      "event": "CSIT321 - T22F : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.07 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.07",
-      "event": "CSIT321 - T22G : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.07 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.07",
-      "event": "CSIT321 - T22A : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.07 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.07",
-      "event": "CSIT321 - T22B : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.07 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.07",
-      "event": "CSIT321 - T22C : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.07 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "2:30 PM",
-      "start_min": 510,
-      "end_min": 870,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.12",
-      "event": "CSIT321 - T26B : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.12 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "2:30 PM",
-      "start_min": 510,
-      "end_min": 870,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.12",
-      "event": "CSIT321 - T26C : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.12 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "2:30 PM",
-      "start_min": 510,
-      "end_min": 870,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.12",
-      "event": "CSIT321 - T26D : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.12 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "2:30 PM",
-      "start_min": 510,
-      "end_min": 870,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.12",
-      "event": "CSIT321 - T26E : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.12 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "2:30 PM",
-      "start_min": 510,
-      "end_min": 870,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.12",
-      "event": "CSIT321 - T26F : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.12 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "2:30 PM",
-      "start_min": 510,
-      "end_min": 870,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.12",
-      "event": "CSIT321 - T26A : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.5.12 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "2:30 PM",
-      "start_min": 510,
-      "end_min": 870,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.13",
-      "event": "CSIT321 - T21C : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "2:30 PM",
-      "start_min": 510,
-      "end_min": 870,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.13",
-      "event": "CSIT321 - T21D : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "2:30 PM",
-      "start_min": 510,
-      "end_min": 870,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.13",
-      "event": "CSIT321 - T21E : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "2:30 PM",
-      "start_min": 510,
-      "end_min": 870,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.13",
-      "event": "CSIT321 - T21F : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "2:30 PM",
-      "start_min": 510,
-      "end_min": 870,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.13",
-      "event": "CSIT321 - T21A : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "2:30 PM",
-      "start_min": 510,
-      "end_min": 870,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.13",
-      "event": "CSIT321 - T21B : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.13 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.08",
-      "event": "CSIT321 - T23F : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.08 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.08",
-      "event": "CSIT321 - T23G : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.08 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.08",
-      "event": "CSIT321 - T23A : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.08 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.08",
-      "event": "CSIT321 - T23B : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.08 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.08",
-      "event": "CSIT321 - T23C : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.08 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.08",
-      "event": "CSIT321 - T23D : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.08 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.08",
-      "event": "CSIT321 - T23E : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.08 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.08",
-      "event": "CSIT321 - T23H : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.08 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "3:30 PM",
-      "start_min": 510,
-      "end_min": 930,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.08",
-      "event": "CSIT321 - T23N : Project - UoW",
-      "status": "PAST",
-      "description": "Project - UoW",
-      "room_description": "B.4.08 (60pax)"
-    },
-    {
-      "start": "9:00 AM",
-      "end": "12:00 PM",
-      "start_min": 540,
-      "end_min": 720,
+      "end_min": 780,
       "block": "D",
       "floor": null,
       "room": "MPSH.A/B",
-      "event": "SIM Netball Training",
+      "event": "SUSS MPSH Bookings (Floorball)",
       "status": "PAST",
       "description": "",
       "room_description": "D.2.02 (Multipurpose Sports Hall)"
-    },
-    {
-      "start": "3:00 PM",
-      "end": "6:00 PM",
-      "start_min": 900,
-      "end_min": 1080,
-      "block": "D",
-      "floor": null,
-      "room": "MPSH.A/B",
-      "event": "SIM Floorball Training",
-      "status": "PAST",
-      "description": "",
-      "room_description": "D.2.02 (Multipurpose Sports Hall)"
-    },
-    {
-      "start": "6:30 PM",
-      "end": "8:30 PM",
-      "start_min": 1110,
-      "end_min": 1230,
-      "block": "D",
-      "floor": null,
-      "room": "MPSH.A/B",
-      "event": "SIM Basketball Training",
-      "status": "CURRENT",
-      "description": "",
-      "room_description": "D.2.02 (Multipurpose Sports Hall)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "12:00 PM",
-      "start_min": 480,
-      "end_min": 720,
-      "block": "D",
-      "floor": null,
-      "room": "TennisCourt2",
-      "event": "FSA Tennis Trainings December 2026",
-      "status": "PAST",
-      "description": "",
-      "room_description": "D.4.01 (Tennis Court 2)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "12:00 PM",
-      "start_min": 480,
-      "end_min": 720,
-      "block": "D",
-      "floor": null,
-      "room": "TennisCourt1",
-      "event": "FSA Tennis Trainings December 2026",
-      "status": "PAST",
-      "description": "",
-      "room_description": "D.4.01 (Tennis Court 1)"
     }
   ],
   "auto": true
