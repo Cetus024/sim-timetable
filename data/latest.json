@@ -2,12 +2,12 @@
   "version": 2,
   "source": "https://scheduling.sim.edu.sg/rad/rest/campus?id=SIM",
   "campus": "SIM Campus",
-  "scraped_at": "2026-12-21T22:53:28.970Z",
+  "scraped_at": "2026-12-22T21:18:42.735Z",
   "schedule_dates": [
-    "2026-12-22"
+    "2026-12-23"
   ],
   "incomplete": false,
-  "site_total": 69,
+  "site_total": 29,
   "rooms": [
     {
       "room": "LT.A.1.20",
@@ -87,7 +87,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 2,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LAB.A.5.08B",
@@ -103,7 +103,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.A.2.10",
@@ -143,7 +143,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 3,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.A.1.09A",
@@ -351,7 +351,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 1
+      "activities": 2
     },
     {
       "room": "SR.A.2.12",
@@ -359,7 +359,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 2,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.A.4.16",
@@ -375,7 +375,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.A.3.12",
@@ -455,7 +455,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.A.3.09B",
@@ -503,7 +503,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.A.3.09A",
@@ -535,7 +535,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.A.4.17C",
@@ -543,7 +543,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 3
+      "activities": 0
     },
     {
       "room": "SR.A.4.03",
@@ -559,7 +559,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.A.4.09A",
@@ -567,7 +567,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 2
+      "activities": 0
     },
     {
       "room": "SR.A.4.06",
@@ -679,7 +679,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 3,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "SR.A.5.09A/A.5.09B",
@@ -687,7 +687,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 5,
-      "activities": 3
+      "activities": 0
     },
     {
       "room": "SR.A.3.05B",
@@ -719,7 +719,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "LAB.A.5.14",
@@ -775,7 +775,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "SR.A.3.05A",
@@ -799,7 +799,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "TR.7",
@@ -831,7 +831,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "TR.3",
@@ -871,7 +871,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "A.5.01B_RS",
@@ -927,7 +927,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "FR.A.3.05A",
@@ -959,7 +959,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 2
+      "activities": 0
     },
     {
       "room": "SR.B.3.07/B.3.08",
@@ -999,7 +999,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 2,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.2.06",
@@ -1119,7 +1119,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": null,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "SR.B.3.11",
@@ -1135,7 +1135,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": null,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.3.05",
@@ -1223,7 +1223,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 5,
-      "activities": 4
+      "activities": 0
     },
     {
       "room": "SR.B.2.09",
@@ -1239,7 +1239,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.3.16",
@@ -1247,7 +1247,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 3,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.4.01",
@@ -1255,7 +1255,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 3
+      "activities": 0
     },
     {
       "room": "LT.B.4.04",
@@ -1271,7 +1271,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LAB.B.5.15",
@@ -1287,7 +1287,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 3,
-      "activities": 2
+      "activities": 0
     },
     {
       "room": "SR.B.3.10",
@@ -1303,7 +1303,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 5,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.4.16",
@@ -1311,7 +1311,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "SR.B.2.07",
@@ -1327,7 +1327,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 5,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.4.17",
@@ -1335,7 +1335,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 2
+      "activities": 0
     },
     {
       "room": "SR.B.2.10",
@@ -1431,7 +1431,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 5,
-      "activities": 3
+      "activities": 0
     },
     {
       "room": "SR.B.5.07",
@@ -1447,7 +1447,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 3
+      "activities": 0
     },
     {
       "room": "SR.B.4.07",
@@ -1455,7 +1455,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "SR.B.5.10",
@@ -1503,7 +1503,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 1
+      "activities": 0
     },
     {
       "room": "LT.B.3.06",
@@ -2455,7 +2455,7 @@
       "building": "SIM Campus Block D",
       "block": "D",
       "floor": 1,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "MPSH.A/B",
@@ -2495,7 +2495,7 @@
       "building": "SIM Campus Block D",
       "block": "D",
       "floor": null,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "TennisCourt1",
@@ -2503,7 +2503,7 @@
       "building": "SIM Campus Block D",
       "block": "D",
       "floor": null,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "D.Others.3",
@@ -2620,32 +2620,6 @@
   ],
   "rows": [
     {
-      "start": "8:30 AM",
-      "end": "11:30 AM",
-      "start_min": 510,
-      "end_min": 690,
-      "block": "A",
-      "floor": 2,
-      "room": "LT.A.2.08",
-      "event": "FN1202 - L80 : Intro to Finance - UoL",
-      "status": "PAST",
-      "description": "Intro to Finance - UoL",
-      "room_description": "A.2.08 (192pax)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "2:00 PM",
-      "start_min": 480,
-      "end_min": 840,
-      "block": "A",
-      "floor": 4,
-      "room": "SR.A.4.01A/A.4.01B",
-      "event": "Diploma Informed and Interact Orientation - December",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.01A/A.4.01B (Combined-102pax)"
-    },
-    {
       "start": "10:00 AM",
       "end": "1:00 PM",
       "start_min": 600,
@@ -2653,7 +2627,7 @@
       "block": "A",
       "floor": 3,
       "room": "SR.A.3.01A/A.3.01B",
-      "event": "AU003_UGRD_2642_SP - ISIT207 : Exam Session",
+      "event": "AU003_UGRD_2642_SP - CSIT115 : Exam Session",
       "status": "PAST",
       "description": "",
       "room_description": "A.3.01A/A.3.01B (Combined-102pax)"
@@ -2683,19 +2657,6 @@
       "status": "PAST",
       "description": "",
       "room_description": "A.3.01A/A.3.01B (Combined-102pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "11:30 AM",
-      "start_min": 510,
-      "end_min": 690,
-      "block": "A",
-      "floor": 3,
-      "room": "LT.A.3.05C",
-      "event": "FN1202 - L40 : Intro to Finance - UoL",
-      "status": "PAST",
-      "description": "Intro to Finance - UoL",
-      "room_description": "A.3.05C (192pax)"
     },
     {
       "start": "8:30 AM",
@@ -2711,6 +2672,19 @@
       "room_description": "A.4.17B (60pax) Havard Room"
     },
     {
+      "start": "10:00 AM",
+      "end": "11:30 AM",
+      "start_min": 600,
+      "end_min": 690,
+      "block": "A",
+      "floor": 4,
+      "room": "LT.A.4.17A",
+      "event": "CPBMC004 - L01 : Thinking Skills in the Digital - SIM",
+      "status": "PAST",
+      "description": "Thinking Skills in the Digital - SIM",
+      "room_description": "A.4.17A (60pax) Havard Room"
+    },
+    {
       "start": "12:00 PM",
       "end": "3:00 PM",
       "start_min": 720,
@@ -2718,127 +2692,23 @@
       "block": "A",
       "floor": 4,
       "room": "LT.A.4.17A",
-      "event": "IS - 221226 : IS",
+      "event": "IS - 231226 : IS",
       "status": "PAST",
       "description": "Independent Study",
       "room_description": "A.4.17A (60pax) Havard Room"
     },
     {
-      "start": "6:00 PM",
-      "end": "9:30 PM",
-      "start_min": 1080,
-      "end_min": 1290,
+      "start": "6:30 PM",
+      "end": "10:00 PM",
+      "start_min": 1110,
+      "end_min": 1320,
       "block": "A",
-      "floor": 2,
-      "room": "SR.A.2.12",
-      "event": "SIM Investment Club IR Department Meeting - December",
-      "status": "PAST",
+      "floor": 3,
+      "room": "SR.A.3.05A/A.3.05B",
+      "event": "SIM IONS EXCO Weekly Meeting",
+      "status": "CURRENT",
       "description": "",
-      "room_description": "A.2.12 (48pax)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "2:00 PM",
-      "start_min": 480,
-      "end_min": 840,
-      "block": "A",
-      "floor": 4,
-      "room": "LT.A.4.07A",
-      "event": "SIM Orientation Jan 2027",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.07A (80pax)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "2:00 PM",
-      "start_min": 480,
-      "end_min": 840,
-      "block": "A",
-      "floor": 4,
-      "room": "LT.A.4.04",
-      "event": "SIM Orientation Jan 2027",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.04 (80pax)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "2:00 PM",
-      "start_min": 480,
-      "end_min": 840,
-      "block": "A",
-      "floor": 4,
-      "room": "LT.A.4.08",
-      "event": "SIM Orientation Jan 2027",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.08 (192pax)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "2:00 PM",
-      "start_min": 480,
-      "end_min": 840,
-      "block": "A",
-      "floor": null,
-      "room": "Foyer.A",
-      "event": "SIM Orientation Jan 2027",
-      "status": "PAST",
-      "description": "",
-      "room_description": "4.02B Foyer A"
-    },
-    {
-      "start": "10:00 AM",
-      "end": "1:00 PM",
-      "start_min": 600,
-      "end_min": 780,
-      "block": "A",
-      "floor": 4,
-      "room": "SR.A.4.17C",
-      "event": "PSYC327 Sup Exam 2",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.17C (48pax-CRS)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "10:00 AM",
-      "start_min": 510,
-      "end_min": 600,
-      "block": "A",
-      "floor": 4,
-      "room": "SR.A.4.17C",
-      "event": "EA Invigilator Setup",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.17C (48pax-CRS)"
-    },
-    {
-      "start": "1:00 PM",
-      "end": "1:30 PM",
-      "start_min": 780,
-      "end_min": 810,
-      "block": "A",
-      "floor": 4,
-      "room": "SR.A.4.17C",
-      "event": "EA Invigilator Setdown",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.17C (48pax-CRS)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "2:00 PM",
-      "start_min": 480,
-      "end_min": 840,
-      "block": "A",
-      "floor": 4,
-      "room": "SR.A.4.07B",
-      "event": "ISO Care Package Collection",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.07B (48pax)"
+      "room_description": "A.3.05A/A.3.05B (Combined-90pax)"
     },
     {
       "start": "12:00 PM",
@@ -2847,63 +2717,11 @@
       "end_min": 810,
       "block": "A",
       "floor": 4,
-      "room": "SR.A.4.09A",
-      "event": "FN1202 - TC1 : Intro to Finance - UoL",
+      "room": "LT.A.4.09B",
+      "event": "CPBMC004 - L01 : Thinking Skills in the Digital - SIM",
       "status": "PAST",
-      "description": "Intro to Finance - UoL",
-      "room_description": "A.4.09A (48pax-CRS)"
-    },
-    {
-      "start": "1:30 PM",
-      "end": "3:00 PM",
-      "start_min": 810,
-      "end_min": 900,
-      "block": "A",
-      "floor": 4,
-      "room": "SR.A.4.09A",
-      "event": "FN1202 - TC2 : Intro to Finance - UoL",
-      "status": "PAST",
-      "description": "Intro to Finance - UoL",
-      "room_description": "A.4.09A (48pax-CRS)"
-    },
-    {
-      "start": "10:00 AM",
-      "end": "12:00 PM",
-      "start_min": 600,
-      "end_min": 720,
-      "block": "A",
-      "floor": 5,
-      "room": "SR.A.5.09A/A.5.09B",
-      "event": "AU003_UGRD_2642_SP - MGNT110 : Exam Session",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.5.09A/A.5.09B (Combined-90pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "10:00 AM",
-      "start_min": 510,
-      "end_min": 600,
-      "block": "A",
-      "floor": 5,
-      "room": "SR.A.5.09A/A.5.09B",
-      "event": "EA Invigilator Setup",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.5.09A/A.5.09B (Combined-90pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "12:30 PM",
-      "start_min": 720,
-      "end_min": 750,
-      "block": "A",
-      "floor": 5,
-      "room": "SR.A.5.09A/A.5.09B",
-      "event": "EA Invigilator Setdown",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.5.09A/A.5.09B (Combined-90pax)"
+      "description": "Thinking Skills in the Digital - SIM",
+      "room_description": "A.4.09B (80pax)"
     },
     {
       "start": "12:00 PM",
@@ -2932,27 +2750,27 @@
       "room_description": "A.5.12 (48pax)"
     },
     {
-      "start": "10:00 AM",
-      "end": "3:00 PM",
-      "start_min": 600,
-      "end_min": 900,
+      "start": "7:00 PM",
+      "end": "10:00 PM",
+      "start_min": 1140,
+      "end_min": 1320,
       "block": "A",
       "floor": null,
-      "room": "KoiGarden",
-      "event": "ISO External Booths",
-      "status": "PAST",
+      "room": "ThePlazaArea",
+      "event": "SIM Taekwondo Training - December",
+      "status": "CURRENT",
       "description": "",
-      "room_description": "Koi Garden"
+      "room_description": "The Plaza Area"
     },
     {
       "start": "10:00 AM",
-      "end": "1:00 PM",
+      "end": "12:00 PM",
       "start_min": 600,
-      "end_min": 780,
+      "end_min": 720,
       "block": "A",
       "floor": 5,
       "room": "SR.A.5.09C/A.5.09D",
-      "event": "AU003_UGRD_2642_SP - MGNT110 : Exam Session",
+      "event": "AU003_UGRD_2642_SP - CSIT128 : Exam Session",
       "status": "PAST",
       "description": "",
       "room_description": "A.5.09C/A.5.09D (Combined-104pax)"
@@ -2971,10 +2789,10 @@
       "room_description": "A.5.09C/A.5.09D (Combined-104pax)"
     },
     {
-      "start": "1:00 PM",
-      "end": "1:30 PM",
-      "start_min": 780,
-      "end_min": 810,
+      "start": "12:00 PM",
+      "end": "12:30 PM",
+      "start_min": 720,
+      "end_min": 750,
       "block": "A",
       "floor": 5,
       "room": "SR.A.5.09C/A.5.09D",
@@ -2985,71 +2803,6 @@
     },
     {
       "start": "8:00 AM",
-      "end": "2:00 PM",
-      "start_min": 480,
-      "end_min": 840,
-      "block": "A",
-      "floor": 4,
-      "room": "LT.A.4.05",
-      "event": "SIM Orientation Jan 2027",
-      "status": "PAST",
-      "description": "",
-      "room_description": "A.4.05 (192pax)"
-    },
-    {
-      "start": "8:00 PM",
-      "end": "10:00 PM",
-      "start_min": 1200,
-      "end_min": 1320,
-      "block": "A",
-      "floor": null,
-      "room": "BambooCourtyard",
-      "event": "SIM Silat Training - December",
-      "status": "PAST",
-      "description": "",
-      "room_description": "Bamboo Courtyard"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "2:00 PM",
-      "start_min": 480,
-      "end_min": 840,
-      "block": "A",
-      "floor": null,
-      "room": "Foyer.B",
-      "event": "SIM Orientation Jan 2027",
-      "status": "PAST",
-      "description": "",
-      "room_description": "4.02B Foyer B"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "2:00 PM",
-      "start_min": 480,
-      "end_min": 840,
-      "block": "A",
-      "floor": null,
-      "room": "GrandHall",
-      "event": "SIM Orientation Jan 2027",
-      "status": "PAST",
-      "description": "",
-      "room_description": "4.02B Grand Hall"
-    },
-    {
-      "start": "2:00 PM",
-      "end": "10:00 PM",
-      "start_min": 840,
-      "end_min": 1320,
-      "block": "A",
-      "floor": null,
-      "room": "GrandHall",
-      "event": "SIM Orientation Jan 2027",
-      "status": "PAST",
-      "description": "",
-      "room_description": "4.02B Grand Hall"
-    },
-    {
-      "start": "8:00 AM",
       "end": "10:00 PM",
       "start_min": 480,
       "end_min": 1320,
@@ -3057,33 +2810,20 @@
       "floor": 3,
       "room": "SR.B.3.11/B.3.12",
       "event": "Guided Enrolment and Academic Advise",
-      "status": "PAST",
+      "status": "CURRENT",
       "description": "",
       "room_description": "B.3.11/B.3.12 (Combined-60pax)"
     },
     {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 2,
-      "room": "LT.B.2.01",
-      "event": "IR3210 - L40 : International Political Econ - UoL",
-      "status": "PAST",
-      "description": "International Political Econ - UoL",
-      "room_description": "B.2.01 (134pax-VC)"
-    },
-    {
-      "start": "3:30 PM",
-      "end": "7:00 PM",
-      "start_min": 930,
-      "end_min": 1140,
+      "start": "7:00 PM",
+      "end": "10:00 PM",
+      "start_min": 1140,
+      "end_min": 1320,
       "block": "B",
       "floor": 2,
       "room": "SR.B.2.09/B.2.10",
-      "event": "CFA Research Challenge Internal Selection",
-      "status": "PAST",
+      "event": "SIM Yoga & Pilates Session - December",
+      "status": "CURRENT",
       "description": "",
       "room_description": "B.2.09/B.2.10 (Combined-60pax)"
     },
@@ -3096,7 +2836,7 @@
       "floor": 3,
       "room": "LAB.B.3.13B",
       "event": "Guided Enrolment and Academic Advise",
-      "status": "PAST",
+      "status": "CURRENT",
       "description": "",
       "room_description": "B.3.13B (25pax) Dry Lab"
     },
@@ -3109,7 +2849,7 @@
       "floor": 2,
       "room": "SR.B.2.07/B.2.08",
       "event": "Classin Review",
-      "status": "PAST",
+      "status": "CURRENT",
       "description": "",
       "room_description": "B.2.07/B.2.08 (Combined-60pax)"
     },
@@ -3122,7 +2862,7 @@
       "floor": 3,
       "room": "LAB.B.3.13A",
       "event": "Guided Enrolment and Academic Advise",
-      "status": "PAST",
+      "status": "CURRENT",
       "description": "",
       "room_description": "B.3.13A (25pax) Dry Lab"
     },
@@ -3135,152 +2875,22 @@
       "floor": 3,
       "room": "LAB.B.3.15",
       "event": "Guided Enrolment and Academic Advise",
-      "status": "PAST",
+      "status": "CURRENT",
       "description": "",
       "room_description": "B.3.15 (25pax) Wet Lab"
     },
     {
-      "start": "7:00 PM",
+      "start": "6:00 PM",
       "end": "10:00 PM",
-      "start_min": 1140,
+      "start_min": 1080,
       "end_min": 1320,
       "block": "B",
       "floor": null,
-      "room": "Foyer.C",
-      "event": "SIM FENCING TRAINING",
-      "status": "PAST",
+      "room": "MPH.A1/A2",
+      "event": "SIM Table Tennis Training - December",
+      "status": "CURRENT",
       "description": "",
-      "room_description": "MPH Foyer C"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "11:30 AM",
-      "start_min": 510,
-      "end_min": 690,
-      "block": "B",
-      "floor": 5,
-      "room": "LT.B.5.01",
-      "event": "SP2079 - L41 : Elements of Soc & Applied Psy - UoL",
-      "status": "PAST",
-      "description": "Elements of Soc & Applied Psy - UoL",
-      "room_description": "B.5.01 (134pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 5,
-      "room": "LT.B.5.01",
-      "event": "MN2032 - L43 : Management Science Methods - UoL",
-      "status": "PAST",
-      "description": "Management Science Methods - UoL",
-      "room_description": "B.5.01 (134pax)"
-    },
-    {
-      "start": "3:30 PM",
-      "end": "6:30 PM",
-      "start_min": 930,
-      "end_min": 1110,
-      "block": "B",
-      "floor": 5,
-      "room": "LT.B.5.01",
-      "event": "MN2032 - L41 : Management Science Methods - UoL",
-      "status": "PAST",
-      "description": "Management Science Methods - UoL",
-      "room_description": "B.5.01 (134pax)"
-    },
-    {
-      "start": "7:00 PM",
-      "end": "10:00 PM",
-      "start_min": 1140,
-      "end_min": 1320,
-      "block": "B",
-      "floor": 5,
-      "room": "LT.B.5.01",
-      "event": "FN2029 - LP01 : Financial Intermediation - UoL",
-      "status": "PAST",
-      "description": "Financial Intermediation - UoL",
-      "room_description": "B.5.01 (134pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "11:30 AM",
-      "start_min": 510,
-      "end_min": 690,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.06",
-      "event": "ST2187 - L41 : Biz Anlyts, Appl Mod & Predict - UoL",
-      "status": "PAST",
-      "description": "Biz Anlyts, Appl Mod & Predict - UoL",
-      "room_description": "B.4.06 (188pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 3,
-      "room": "LT.B.3.16",
-      "event": "MN3211 - L41 : Human Resource Management - UoL",
-      "status": "PAST",
-      "description": "Human Resource Management - UoL",
-      "room_description": "B.3.16 (134pax-CRS)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.01",
-      "event": "MN1178 - L80 : Bsn & Mgt in a Global Context - UoL",
-      "status": "PAST",
-      "description": "Bsn & Mgt in a Global Context - UoL",
-      "room_description": "B.4.01 (134pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "11:30 AM",
-      "start_min": 510,
-      "end_min": 690,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.01",
-      "event": "MN2177 - L43 : Core Management Concepts - UoL",
-      "status": "PAST",
-      "description": "Core Management Concepts - UoL",
-      "room_description": "B.4.01 (134pax)"
-    },
-    {
-      "start": "7:00 PM",
-      "end": "10:00 PM",
-      "start_min": 1140,
-      "end_min": 1320,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.01",
-      "event": "AC3094 - LP01 : Auditing and Assurance - UoL",
-      "status": "PAST",
-      "description": "Auditing and Assurance - UoL",
-      "room_description": "B.4.01 (134pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.03",
-      "event": "ST2134 - L41B : Adv Stats : Stats Inference - UoL",
-      "status": "PAST",
-      "description": "Adv Stats : Stats Inference - UoL",
-      "room_description": "B.4.03 (188pax)"
+      "room_description": "MPH A1/A2 (280pax)"
     },
     {
       "start": "8:00 AM",
@@ -3291,152 +2901,9 @@
       "floor": 5,
       "room": "LAB.B.5.15",
       "event": "Guided Enrolment and Academic Advise",
-      "status": "PAST",
+      "status": "CURRENT",
       "description": "",
       "room_description": "B.5.15 (Lab-60pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 3,
-      "room": "LT.B.3.04",
-      "event": "IS3167 - L40 : Mgt & Innovation of E-Business - UoL",
-      "status": "PAST",
-      "description": "Mgt & Innovation of E-Business - UoL",
-      "room_description": "B.3.04 (130pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "11:30 AM",
-      "start_min": 510,
-      "end_min": 690,
-      "block": "B",
-      "floor": 3,
-      "room": "LT.B.3.04",
-      "event": "AC3059 - L40 : Financial Management - UoL",
-      "status": "PAST",
-      "description": "Financial Management - UoL",
-      "room_description": "B.3.04 (130pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "9:30 PM",
-      "start_min": 510,
-      "end_min": 1290,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.12/B.5.13",
-      "event": "SIM RMITSC IPT Initial Dry Run",
-      "status": "PAST",
-      "description": "",
-      "room_description": "B.5.12/B.5.13 (Combined-120pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.16",
-      "event": "EC3115 - L40 : Monetary Economics - UoL",
-      "status": "PAST",
-      "description": "Monetary Economics - UoL",
-      "room_description": "B.4.16 (134pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 5,
-      "room": "LT.B.5.04",
-      "event": "MN2028 - L41 : Managerial Economics - UoL",
-      "status": "PAST",
-      "description": "Managerial Economics - UoL",
-      "room_description": "B.5.04 (130pax-CRS)"
-    },
-    {
-      "start": "7:00 PM",
-      "end": "10:00 PM",
-      "start_min": 1140,
-      "end_min": 1320,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.17",
-      "event": "CSCI316 - W01 : Big Data Mining Tech & Impl - UoW",
-      "status": "PAST",
-      "description": "Big Data Mining Tech & Impl - UoW",
-      "room_description": "B.4.17 (296pax)"
-    },
-    {
-      "start": "8:00 AM",
-      "end": "2:00 PM",
-      "start_min": 480,
-      "end_min": 840,
-      "block": "B",
-      "floor": 4,
-      "room": "LT.B.4.17",
-      "event": "SIM Orientation Jan 2027",
-      "status": "PAST",
-      "description": "",
-      "room_description": "B.4.17 (296pax)"
-    },
-    {
-      "start": "12:00 PM",
-      "end": "3:00 PM",
-      "start_min": 720,
-      "end_min": 900,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.09",
-      "event": "IS2184 - C41B : Information Systems Management - UoL",
-      "status": "PAST",
-      "description": "Information Systems Management - UoL",
-      "room_description": "B.5.09 (60pax)"
-    },
-    {
-      "start": "8:30 AM",
-      "end": "11:30 AM",
-      "start_min": 510,
-      "end_min": 690,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.09",
-      "event": "IS2184 - C41A : Information Systems Management - UoL",
-      "status": "PAST",
-      "description": "Information Systems Management - UoL",
-      "room_description": "B.5.09 (60pax)"
-    },
-    {
-      "start": "3:30 PM",
-      "end": "6:30 PM",
-      "start_min": 930,
-      "end_min": 1110,
-      "block": "B",
-      "floor": 5,
-      "room": "SR.B.5.09",
-      "event": "IS2184 - C41C : Information Systems Management - UoL",
-      "status": "PAST",
-      "description": "Information Systems Management - UoL",
-      "room_description": "B.5.09 (60pax)"
-    },
-    {
-      "start": "10:00 AM",
-      "end": "12:00 PM",
-      "start_min": 600,
-      "end_min": 720,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.12",
-      "event": "AU003_GRAD_2642_SP - CSIT985 : Exam Session",
-      "status": "PAST",
-      "description": "",
-      "room_description": "B.4.12 (60pax)"
     },
     {
       "start": "8:30 AM",
@@ -3445,50 +2912,63 @@
       "end_min": 600,
       "block": "B",
       "floor": 4,
-      "room": "SR.B.4.12",
-      "event": "EA Invigilator Setup",
+      "room": "SR.B.4.07",
+      "event": "CPBMC004 - L01 : Thinking Skills in the Digital - SIM",
       "status": "PAST",
-      "description": "",
-      "room_description": "B.4.12 (60pax)"
+      "description": "Thinking Skills in the Digital - SIM",
+      "room_description": "B.4.07 (60pax)"
     },
     {
-      "start": "12:00 PM",
-      "end": "12:30 PM",
-      "start_min": 720,
-      "end_min": 750,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.12",
-      "event": "EA Invigilator Setdown",
-      "status": "PAST",
-      "description": "",
-      "room_description": "B.4.12 (60pax)"
-    },
-    {
-      "start": "6:00 PM",
+      "start": "6:30 PM",
       "end": "10:00 PM",
-      "start_min": 1080,
+      "start_min": 1110,
       "end_min": 1320,
       "block": "B",
       "floor": 5,
       "room": "SR.B.5.10",
-      "event": "SIMAA \"SIMAARY\" 2026",
-      "status": "PAST",
+      "event": "MYSIM Culture Show Additional Practice (Dec)",
+      "status": "CURRENT",
       "description": "",
       "room_description": "B.5.10 (60pax)"
     },
     {
-      "start": "7:00 PM",
+      "start": "8:30 AM",
+      "end": "10:30 PM",
+      "start_min": 510,
+      "end_min": 1350,
+      "block": "D",
+      "floor": 1,
+      "room": "SR.D.1.02TOD.1.05",
+      "event": "Installation & Replacement Works",
+      "status": "CURRENT",
+      "description": "",
+      "room_description": "D.1.02/3/4/5 (Combined-238pax)"
+    },
+    {
+      "start": "6:00 PM",
+      "end": "9:30 PM",
+      "start_min": 1080,
+      "end_min": 1290,
+      "block": "D",
+      "floor": null,
+      "room": "MPSH.A/B",
+      "event": "SIM Basketball Training",
+      "status": "CURRENT",
+      "description": "",
+      "room_description": "D.2.02 (Multipurpose Sports Hall)"
+    },
+    {
+      "start": "6:30 PM",
       "end": "10:00 PM",
-      "start_min": 1140,
+      "start_min": 1110,
       "end_min": 1320,
-      "block": "B",
-      "floor": 4,
-      "room": "SR.B.4.08",
-      "event": "IS3183 - LP01 : Management and Social Media - UoL",
-      "status": "PAST",
-      "description": "Management and Social Media - UoL",
-      "room_description": "B.4.08 (60pax)"
+      "block": "D",
+      "floor": null,
+      "room": "DanceStudio",
+      "event": "MYSIM Culture Show Practice (Dec)",
+      "status": "CURRENT",
+      "description": "",
+      "room_description": "D.1.06 (Dance Studio)"
     },
     {
       "start": "6:00 PM",
@@ -3497,24 +2977,24 @@
       "end_min": 1320,
       "block": "D",
       "floor": null,
-      "room": "MPSH.A/B",
-      "event": "SIM Tchoukball Training",
-      "status": "PAST",
+      "room": "TennisCourt2",
+      "event": "SIM Tennis Training - December",
+      "status": "CURRENT",
       "description": "",
-      "room_description": "D.2.02 (Multipurpose Sports Hall)"
+      "room_description": "D.4.01 (Tennis Court 2)"
     },
     {
-      "start": "3:30 PM",
-      "end": "6:30 PM",
-      "start_min": 930,
-      "end_min": 1110,
+      "start": "6:00 PM",
+      "end": "10:00 PM",
+      "start_min": 1080,
+      "end_min": 1320,
       "block": "D",
       "floor": null,
-      "room": "DanceStudio",
-      "event": "SIM Salsa Self-Practices (December)",
-      "status": "PAST",
+      "room": "TennisCourt1",
+      "event": "SIM Tennis Training - December",
+      "status": "CURRENT",
       "description": "",
-      "room_description": "D.1.06 (Dance Studio)"
+      "room_description": "D.4.01 (Tennis Court 1)"
     }
   ],
   "auto": true
