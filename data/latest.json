@@ -2,9 +2,9 @@
   "version": 2,
   "source": "https://scheduling.sim.edu.sg/rad/rest/campus?id=SIM",
   "campus": "SIM Campus",
-  "scraped_at": "2026-12-23T21:09:23.452Z",
+  "scraped_at": "2026-12-24T21:10:28.551Z",
   "schedule_dates": [
-    "2026-12-24"
+    "2026-12-25"
   ],
   "incomplete": false,
   "site_total": 3,
