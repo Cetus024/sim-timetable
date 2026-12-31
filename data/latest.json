@@ -2,9 +2,9 @@
   "version": 2,
   "source": "https://scheduling.sim.edu.sg/rad/rest/campus?id=SIM",
   "campus": "SIM Campus",
-  "scraped_at": "2026-12-30T23:47:14.957Z",
+  "scraped_at": "2026-12-31T21:45:41.418Z",
   "schedule_dates": [
-    "2026-12-31"
+    "2027-01-01"
   ],
   "incomplete": false,
   "site_total": 2,
@@ -2628,7 +2628,7 @@
       "floor": 2,
       "room": "SR.B.2.07/B.2.08",
       "event": "Classin Review",
-      "status": "PAST",
+      "status": "CURRENT",
       "description": "",
       "room_description": "B.2.07/B.2.08 (Combined-60pax)"
     },
@@ -2641,7 +2641,7 @@
       "floor": 3,
       "room": "LAB.B.3.13A",
       "event": "HE3 event",
-      "status": "PAST",
+      "status": "CURRENT",
       "description": "",
       "room_description": "B.3.13A (25pax) Dry Lab"
     }
