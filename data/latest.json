@@ -2,12 +2,12 @@
   "version": 2,
   "source": "https://scheduling.sim.edu.sg/rad/rest/campus?id=SIM",
   "campus": "SIM Campus",
-  "scraped_at": "2026-12-31T21:45:41.418Z",
+  "scraped_at": "2027-01-01T22:01:39.999Z",
   "schedule_dates": [
-    "2027-01-01"
+    "2027-01-02"
   ],
   "incomplete": false,
-  "site_total": 2,
+  "site_total": 46,
   "rooms": [
     {
       "room": "LT.A.1.20",
@@ -47,7 +47,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 2,
-      "activities": 0
+      "activities": 2
     },
     {
       "room": "LAB.A.5.12",
@@ -71,7 +71,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 1,
-      "activities": 0
+      "activities": 5
     },
     {
       "room": "LT.A.3.08",
@@ -143,7 +143,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 3,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "LT.A.1.09A",
@@ -287,7 +287,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 2,
-      "activities": 0
+      "activities": 2
     },
     {
       "room": "LT.A.3.02A",
@@ -327,7 +327,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 0
+      "activities": 3
     },
     {
       "room": "SR.A.2.15",
@@ -351,7 +351,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 0
+      "activities": 2
     },
     {
       "room": "SR.A.2.12",
@@ -391,7 +391,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 3,
-      "activities": 0
+      "activities": 2
     },
     {
       "room": "SR.A.3.15",
@@ -415,7 +415,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "LT.A.4.10",
@@ -439,7 +439,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 3,
-      "activities": 0
+      "activities": 2
     },
     {
       "room": "LT.A.4.02A",
@@ -455,7 +455,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "LT.A.3.09B",
@@ -479,7 +479,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 2,
-      "activities": 0
+      "activities": 2
     },
     {
       "room": "SR.A.2.14",
@@ -599,7 +599,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "SR.A.3.01B",
@@ -719,7 +719,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": 4,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "LAB.A.5.14",
@@ -839,7 +839,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "GrandHallandFoyers",
@@ -855,7 +855,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "PlazaAreaExternal",
@@ -871,7 +871,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "A.5.01B_RS",
@@ -927,7 +927,7 @@
       "building": "SIM Campus Block A",
       "block": "A",
       "floor": null,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "FR.A.3.05A",
@@ -1151,7 +1151,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 3,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "SR.B.2.08",
@@ -1263,7 +1263,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 0
+      "activities": 4
     },
     {
       "room": "LT.B.4.03",
@@ -1279,7 +1279,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 5,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "LT.B.3.04",
@@ -1335,7 +1335,7 @@
       "building": "SIM Campus Block B",
       "block": "B",
       "floor": 4,
-      "activities": 0
+      "activities": 5
     },
     {
       "room": "SR.B.2.10",
@@ -2463,7 +2463,7 @@
       "building": "SIM Campus Block D",
       "block": "D",
       "floor": null,
-      "activities": 0
+      "activities": 2
     },
     {
       "room": "MPSH.A",
@@ -2495,7 +2495,7 @@
       "building": "SIM Campus Block D",
       "block": "D",
       "floor": null,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "TennisCourt1",
@@ -2503,7 +2503,7 @@
       "building": "SIM Campus Block D",
       "block": "D",
       "floor": null,
-      "activities": 0
+      "activities": 1
     },
     {
       "room": "D.Others.3",
@@ -2620,6 +2620,383 @@
   ],
   "rows": [
     {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "A",
+      "floor": 2,
+      "room": "LT.A.2.17B",
+      "event": "ITSD007 - L03 : IT Project Management - SIM",
+      "status": "PAST",
+      "description": "IT Project Management - SIM",
+      "room_description": "A.2.17B (80pax)"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "A",
+      "floor": 2,
+      "room": "LT.A.2.17B",
+      "event": "ITSD011 - L01 : Programming with Python - SIM",
+      "status": "PAST",
+      "description": "Programming with Python - SIM",
+      "room_description": "A.2.17B (80pax)"
+    },
+    {
+      "start": "3:30 PM",
+      "end": "6:30 PM",
+      "start_min": 930,
+      "end_min": 1110,
+      "block": "A",
+      "floor": 1,
+      "room": "LT.A.1.17",
+      "event": "CSIT321 - L102 : Project - UoW",
+      "status": "PAST",
+      "description": "Project - UoW",
+      "room_description": "A.1.17 (498pax) Auditorium"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "A",
+      "floor": 1,
+      "room": "LT.A.1.17",
+      "event": "ISIT332 - L01 : Business Process Management - UoW",
+      "status": "PAST",
+      "description": "Business Process Management - UoW",
+      "room_description": "A.1.17 (498pax) Auditorium"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "A",
+      "floor": 1,
+      "room": "LT.A.1.17",
+      "event": "ISIT332 - L01 : Business Process Management - UoW",
+      "status": "PAST",
+      "description": "Business Process Management - UoW",
+      "room_description": "A.1.17 (498pax) Auditorium"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "A",
+      "floor": 1,
+      "room": "LT.A.1.17",
+      "event": "ISIT332 - L02 : Business Process Management - UoW",
+      "status": "PAST",
+      "description": "Business Process Management - UoW",
+      "room_description": "A.1.17 (498pax) Auditorium"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "A",
+      "floor": 1,
+      "room": "LT.A.1.17",
+      "event": "ISIT332 - L02 : Business Process Management - UoW",
+      "status": "PAST",
+      "description": "Business Process Management - UoW",
+      "room_description": "A.1.17 (498pax) Auditorium"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "A",
+      "floor": 3,
+      "room": "LT.A.3.05C",
+      "event": "CSIT123 - L01 : Computing & CyberSecurity Fund - UoW",
+      "status": "PAST",
+      "description": "Computing & CyberSecurity Fund - UoW",
+      "room_description": "A.3.05C (192pax)"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "A",
+      "floor": 2,
+      "room": "LT.A.2.09B",
+      "event": "ITSD007 - L01 : IT Project Management - SIM",
+      "status": "PAST",
+      "description": "IT Project Management - SIM",
+      "room_description": "A.2.09B (80pax)"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "A",
+      "floor": 2,
+      "room": "LT.A.2.09B",
+      "event": "ITSD007 - L01 : IT Project Management - SIM",
+      "status": "PAST",
+      "description": "IT Project Management - SIM",
+      "room_description": "A.2.09B (80pax)"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "A",
+      "floor": 4,
+      "room": "LT.A.4.17B",
+      "event": "CSCI251 - L02 : Advanced Programming - UoW",
+      "status": "PAST",
+      "description": "Advanced Programming - UoW",
+      "room_description": "A.4.17B (60pax) Havard Room"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "A",
+      "floor": 4,
+      "room": "LT.A.4.17B",
+      "event": "CSIT128 - L02 : Introduction to Web Technology - UoW",
+      "status": "PAST",
+      "description": "Introduction to Web Technology - UoW",
+      "room_description": "A.4.17B (60pax) Havard Room"
+    },
+    {
+      "start": "3:30 PM",
+      "end": "6:30 PM",
+      "start_min": 930,
+      "end_min": 1110,
+      "block": "A",
+      "floor": 4,
+      "room": "LT.A.4.17B",
+      "event": "MARK213 - L02 : Marketing Principles - UoW",
+      "status": "PAST",
+      "description": "Marketing Principles - UoW",
+      "room_description": "A.4.17B (60pax) Havard Room"
+    },
+    {
+      "start": "3:30 PM",
+      "end": "6:30 PM",
+      "start_min": 930,
+      "end_min": 1110,
+      "block": "A",
+      "floor": 4,
+      "room": "LT.A.4.17A",
+      "event": "CSCI251 - L02 : Advanced Programming - UoW",
+      "status": "PAST",
+      "description": "Advanced Programming - UoW",
+      "room_description": "A.4.17A (60pax) Havard Room"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "A",
+      "floor": 4,
+      "room": "LT.A.4.17A",
+      "event": "ISIT207 - L02 : Frontend Web Programming - UoW",
+      "status": "PAST",
+      "description": "Frontend Web Programming - UoW",
+      "room_description": "A.4.17A (60pax) Havard Room"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "A",
+      "floor": 3,
+      "room": "LT.A.3.09C",
+      "event": "ITSD007 - L02 : IT Project Management - SIM",
+      "status": "PAST",
+      "description": "IT Project Management - SIM",
+      "room_description": "A.3.09C (80pax)"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "A",
+      "floor": 3,
+      "room": "LT.A.3.09C",
+      "event": "ITSC002 - L01 : Intro to Info Tech 2 - SIM",
+      "status": "PAST",
+      "description": "Intro to Info Tech 2 - SIM",
+      "room_description": "A.3.09C (80pax)"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "A",
+      "floor": 4,
+      "room": "LT.A.4.09C",
+      "event": "ITSD003 - L03 : Communications and Networks - SIM",
+      "status": "PAST",
+      "description": "Communications and Networks - SIM",
+      "room_description": "A.4.09C (80pax)"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "A",
+      "floor": 3,
+      "room": "LT.A.3.17B",
+      "event": "BUSG0002 - LF01 : Customer Relationship Mgt - SIM",
+      "status": "PAST",
+      "description": "Customer Relationship Mgt - SIM",
+      "room_description": "A.3.17B (80pax)"
+    },
+    {
+      "start": "3:30 PM",
+      "end": "6:30 PM",
+      "start_min": 930,
+      "end_min": 1110,
+      "block": "A",
+      "floor": 3,
+      "room": "LT.A.3.17B",
+      "event": "ITSD003 - L03 : Communications and Networks - SIM",
+      "status": "PAST",
+      "description": "Communications and Networks - SIM",
+      "room_description": "A.3.17B (80pax)"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "A",
+      "floor": 4,
+      "room": "LT.A.4.04",
+      "event": "ITSD011 - L02 : Programming with Python - SIM",
+      "status": "PAST",
+      "description": "Programming with Python - SIM",
+      "room_description": "A.4.04 (80pax)"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "A",
+      "floor": 2,
+      "room": "SR.A.2.11",
+      "event": "CSIT123 - L02 : Computing & CyberSecurity Fund - UoW",
+      "status": "PAST",
+      "description": "Computing & CyberSecurity Fund - UoW",
+      "room_description": "A.2.11 (48pax)"
+    },
+    {
+      "start": "3:30 PM",
+      "end": "6:30 PM",
+      "start_min": 930,
+      "end_min": 1110,
+      "block": "A",
+      "floor": 2,
+      "room": "SR.A.2.11",
+      "event": "CSIT110 - L02 : Fundamental Programming w Pyth - UoW",
+      "status": "PAST",
+      "description": "Fundamental Programming w Pyth - UoW",
+      "room_description": "A.2.11 (48pax)"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "6:30 PM",
+      "start_min": 510,
+      "end_min": 1110,
+      "block": "A",
+      "floor": null,
+      "room": "TR.2",
+      "event": "Tutor Room for UOW visiting lecturer - Jun Yan",
+      "status": "PAST",
+      "description": "",
+      "room_description": "Tutor Room 2"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "A",
+      "floor": 4,
+      "room": "LT.A.4.09B",
+      "event": "BUSG0002 - LF01 : Customer Relationship Mgt - SIM",
+      "status": "PAST",
+      "description": "Customer Relationship Mgt - SIM",
+      "room_description": "A.4.09B (80pax)"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "6:30 PM",
+      "start_min": 510,
+      "end_min": 1110,
+      "block": "A",
+      "floor": null,
+      "room": "TR.3",
+      "event": "Tutor Room for UOW visiting lecturer - Su, Guoxin",
+      "status": "PAST",
+      "description": "",
+      "room_description": "Tutor Room 3"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "6:30 PM",
+      "start_min": 510,
+      "end_min": 1110,
+      "block": "A",
+      "floor": null,
+      "room": "TR.4",
+      "event": "Tutor Room for UOW visiting lecturer - Guo, Fuchun",
+      "status": "PAST",
+      "description": "",
+      "room_description": "Tutor Room 4"
+    },
+    {
+      "start": "9:00 AM",
+      "end": "11:00 AM",
+      "start_min": 540,
+      "end_min": 660,
+      "block": "A",
+      "floor": null,
+      "room": "BambooCourtyard",
+      "event": "SIM Taekwondo Training - January",
+      "status": "PAST",
+      "description": "",
+      "room_description": "Bamboo Courtyard"
+    },
+    {
+      "start": "2:00 PM",
+      "end": "5:00 PM",
+      "start_min": 840,
+      "end_min": 1020,
+      "block": "A",
+      "floor": null,
+      "room": "Foyer.B",
+      "event": "Fencing Training",
+      "status": "PAST",
+      "description": "",
+      "room_description": "4.02B Foyer B"
+    },
+    {
       "start": "8:30 AM",
       "end": "10:00 PM",
       "start_min": 510,
@@ -2628,7 +3005,7 @@
       "floor": 2,
       "room": "SR.B.2.07/B.2.08",
       "event": "Classin Review",
-      "status": "CURRENT",
+      "status": "PAST",
       "description": "",
       "room_description": "B.2.07/B.2.08 (Combined-60pax)"
     },
@@ -2641,9 +3018,204 @@
       "floor": 3,
       "room": "LAB.B.3.13A",
       "event": "HE3 event",
-      "status": "CURRENT",
+      "status": "PAST",
       "description": "",
       "room_description": "B.3.13A (25pax) Dry Lab"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "B",
+      "floor": 3,
+      "room": "LT.B.3.17",
+      "event": "CSCI203 - W01 : Algorithms & Data Structures - UoW",
+      "status": "PAST",
+      "description": "Algorithms & Data Structures - UoW",
+      "room_description": "B.3.17 (296pax-CRS)"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "B",
+      "floor": 4,
+      "room": "LT.B.4.04",
+      "event": "CSCI361 - L01 : Cryptography & Secure Apps - UoW",
+      "status": "PAST",
+      "description": "Cryptography & Secure Apps - UoW",
+      "room_description": "B.4.04 (130pax)"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "B",
+      "floor": 4,
+      "room": "LT.B.4.04",
+      "event": "CSCI361 - L01 : Cryptography & Secure Apps - UoW",
+      "status": "PAST",
+      "description": "Cryptography & Secure Apps - UoW",
+      "room_description": "B.4.04 (130pax)"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "B",
+      "floor": 4,
+      "room": "LT.B.4.04",
+      "event": "CSCI361 - L02 : Cryptography & Secure Apps - UoW",
+      "status": "PAST",
+      "description": "Cryptography & Secure Apps - UoW",
+      "room_description": "B.4.04 (130pax)"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "B",
+      "floor": 4,
+      "room": "LT.B.4.04",
+      "event": "CSCI361 - L02 : Cryptography & Secure Apps - UoW",
+      "status": "PAST",
+      "description": "Cryptography & Secure Apps - UoW",
+      "room_description": "B.4.04 (130pax)"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "B",
+      "floor": 5,
+      "room": "LAB.B.5.15",
+      "event": "CSIT128 - T01P : Introduction to Web Technology - UoW",
+      "status": "PAST",
+      "description": "Introduction to Web Technology - UoW",
+      "room_description": "B.5.15 (Lab-60pax)"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "B",
+      "floor": 4,
+      "room": "LT.B.4.17",
+      "event": "CSCI316 - L02 : Big Data Mining Tech & Impl - UoW",
+      "status": "PAST",
+      "description": "Big Data Mining Tech & Impl - UoW",
+      "room_description": "B.4.17 (296pax)"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "B",
+      "floor": 4,
+      "room": "LT.B.4.17",
+      "event": "CSCI316 - L02 : Big Data Mining Tech & Impl - UoW",
+      "status": "PAST",
+      "description": "Big Data Mining Tech & Impl - UoW",
+      "room_description": "B.4.17 (296pax)"
+    },
+    {
+      "start": "8:30 AM",
+      "end": "11:30 AM",
+      "start_min": 510,
+      "end_min": 690,
+      "block": "B",
+      "floor": 4,
+      "room": "LT.B.4.17",
+      "event": "CSCI316 - L01 : Big Data Mining Tech & Impl - UoW",
+      "status": "PAST",
+      "description": "Big Data Mining Tech & Impl - UoW",
+      "room_description": "B.4.17 (296pax)"
+    },
+    {
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "start_min": 720,
+      "end_min": 900,
+      "block": "B",
+      "floor": 4,
+      "room": "LT.B.4.17",
+      "event": "CSCI316 - L01 : Big Data Mining Tech & Impl - UoW",
+      "status": "PAST",
+      "description": "Big Data Mining Tech & Impl - UoW",
+      "room_description": "B.4.17 (296pax)"
+    },
+    {
+      "start": "3:30 PM",
+      "end": "6:30 PM",
+      "start_min": 930,
+      "end_min": 1110,
+      "block": "B",
+      "floor": 4,
+      "room": "LT.B.4.17",
+      "event": "CSCI203 - L01 : Algorithms & Data Structures - UoW",
+      "status": "PAST",
+      "description": "Algorithms & Data Structures - UoW",
+      "room_description": "B.4.17 (296pax)"
+    },
+    {
+      "start": "9:00 AM",
+      "end": "12:00 PM",
+      "start_min": 540,
+      "end_min": 720,
+      "block": "D",
+      "floor": null,
+      "room": "MPSH.A/B",
+      "event": "SIM Netball Training",
+      "status": "PAST",
+      "description": "",
+      "room_description": "D.2.02 (Multipurpose Sports Hall)"
+    },
+    {
+      "start": "4:00 PM",
+      "end": "8:00 PM",
+      "start_min": 960,
+      "end_min": 1200,
+      "block": "D",
+      "floor": null,
+      "room": "MPSH.A/B",
+      "event": "SIM Basketball Training",
+      "status": "PAST",
+      "description": "",
+      "room_description": "D.2.02 (Multipurpose Sports Hall)"
+    },
+    {
+      "start": "8:00 AM",
+      "end": "6:30 PM",
+      "start_min": 480,
+      "end_min": 1110,
+      "block": "D",
+      "floor": null,
+      "room": "TennisCourt2",
+      "event": "FSA Tennis Trainings January 2027 (weekends)",
+      "status": "PAST",
+      "description": "",
+      "room_description": "D.4.01 (Tennis Court 2)"
+    },
+    {
+      "start": "8:00 AM",
+      "end": "6:30 PM",
+      "start_min": 480,
+      "end_min": 1110,
+      "block": "D",
+      "floor": null,
+      "room": "TennisCourt1",
+      "event": "FSA Tennis Trainings January 2027 (weekends)",
+      "status": "PAST",
+      "description": "",
+      "room_description": "D.4.01 (Tennis Court 1)"
     }
   ],
   "auto": true
